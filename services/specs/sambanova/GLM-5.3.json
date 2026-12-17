@@ -6,7 +6,7 @@
       "context_length": 1048576,
       "litellm_provider": "sail",
       "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_output_tokens": 131072,
       "metadata_sources": {
         "context_length": "openrouter"
       },
