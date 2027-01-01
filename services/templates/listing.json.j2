@@ -45,12 +45,7 @@
       the same three-way dispatch the hand-written block had. The capability
       now also picks the CONNECTIVITY probe: previously every shape got the
       chat probe (`llm_connectivity`), so an embedding or transcription service
-      was proved by a /chat/completions call it does not serve.
-
-      The two SambaNova transcription examples are SIBLINGS of the sentinel:
-      `expand_presets` merges siblings over the expanded mapping, so a listing
-      keeps documents the collection cannot derive — these are repo-local
-      files, not presets. -#}
+      was proved by a /chat/completions call it does not serve. -#}
   "documents": {
 {%- if is_embedding %}
     "$llm_example_collection": {
@@ -65,24 +60,6 @@
       "formats": ["openai"],
       "upstream_dialect": "openai",
       "sleep": 5
-    },
-    "JavaScript code example": {
-      "category": "code_example",
-      "description": "Example code to use the model",
-      "file_path": "../../docs/code-example-prerecordedtranscription.js.j2",
-      "is_active": true,
-      "is_public": true,
-      "mime_type": "javascript",
-      "meta": {"sleep_after_test": 5}
-    },
-    "cURL code example": {
-      "category": "code_example",
-      "description": "Example code to use the model",
-      "file_path": "../../docs/code-example-prerecordedtranscription.sh.j2",
-      "is_active": true,
-      "is_public": true,
-      "mime_type": "bash",
-      "meta": {"sleep_after_test": 5}
     }
 {%- else %}
     "$llm_example_collection": {
